@@ -15,7 +15,7 @@ bin/rails --version
 bundle exec rspec
 ```
 
-作業場所が `/home/vscode/rspec_practice`、アプリのRailsが `Rails 8.0.2.1`、テスト結果が `17 examples, 0 failures` であることを確認します。以前にStretchを進めている場合は、その分だけ件数が増えます。
+作業場所が `/home/vscode/rspec_practice`、アプリのRailsが `Rails 8.1.4.1`、テスト結果が `17 examples, 0 failures` であることを確認します。以前にStretchを進めている場合は、その分だけ件数が増えます。
 
 フォルダがない場合は、Practiceのバックアップを戻すか、Practiceの準備から再開してください。フォルダがあるのに失敗する場合は、表示されたエラーとPracticeの手順を確認し、既存のファイルを消して作り直さないでください。
 
@@ -2035,4 +2035,4 @@ Practiceの17件と合わせて `63 examples, 0 failures` を確認します。�
 
 提出・バックアップ・Codespaceの再開は[Practiceの「作業を終える前に」](practice.md#作業を終える前に)と同じ手順です。第17週に向けてアプリを残してください。
 
-参考：[RubyのString](https://docs.ruby-lang.org/en/3.2/String.html)・[RubyのArray](https://docs.ruby-lang.org/en/3.2/Array.html)
+参考：[RubyのString](https://docs.ruby-lang.org/en/3.4/String.html)・[RubyのArray](https://docs.ruby-lang.org/en/3.4/Array.html)
