@@ -35,7 +35,7 @@ rails -v
 sqlite3 --version
 ```
 
-作業場所が `/home/vscode`、Railsが `Rails 8.0.2.1` と表示されることを確認します。RubyとSQLiteもバージョンが表示されれば使える状態です。
+作業場所が `/home/vscode`、Rubyの表示が `ruby 3.4.13` で始まり、Railsが `Rails 8.1.4.1` と表示されることを確認します。SQLiteもバージョン番号が表示されれば使える状態です。
 
 起動エラーや `command not found` が出た場合は、その表示を残して先生に確認してください。
 
@@ -44,11 +44,11 @@ sqlite3 --version
 次のコマンドを実行します。
 
 ```bash
-rails _8.0.2.1_ new rspec_practice --database=sqlite3 --skip-test --skip-bundle
+rails _8.1.4.1_ new rspec_practice --database=sqlite3 --skip-test --skip-bundle
 cd /home/vscode/rspec_practice
 ```
 
-- `_8.0.2.1_`：使うRailsのバージョンを指定します。
+- `_8.1.4.1_`：アプリを生成するRailsコマンドのバージョンを指定します。
 - `--database=sqlite3`：SQLiteを使います。
 - `--skip-test`：標準のMinitest用ファイルを生成しません。RSpecは後で追加します。
 - `--skip-bundle`：ライブラリのインストールを次の手順で自分で行います。
@@ -58,18 +58,10 @@ cd /home/vscode/rspec_practice
 `rspec_practice/Gemfile` を開き、`gem "rails", ...` の行だけを次に変更して保存します。他の行は残します。
 
 ```ruby
-gem "rails", "8.0.2.1"
+gem "rails", "8.1.4.1"
 ```
 
 生成時だけでなく、アプリで使うRailsもこのバージョンに揃えます。
-
-続けて、その行のすぐ下に次の1行を追加して保存します。
-
-```ruby
-gem "json", "~> 2.0"
-```
-
-Rails 8.0.2.1に合わせてJSON処理のライブラリを2系に揃えます。3系では記事フォームを開く際に互換性のエラーが起きるためです。
 
 ターミナルで実行します。
 
@@ -79,7 +71,7 @@ bundle install
 bin/rails --version
 ```
 
-`Bundle complete!` と `Rails 8.0.2.1` を確認します。インストールに失敗した場合は、次へ進まずエラーを確認してください。
+`Bundle complete!` と `Rails 8.1.4.1` を確認します。インストールに失敗した場合は、次へ進まずエラーを確認してください。
 
 今回は `--skip-bundle` を指定したので、通常はアプリ作成時に行われるJavaScriptの初期設定も自分で実行します。
 
